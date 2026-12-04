@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I’m Aahana Ahir</h1>
 
 <p align="center">
-  <strong>Computer Science · VIT Bhopal University · Class of 2027</strong><br>
+  <strong>Final-year Computer Science student · VIT Bhopal University · Class of 2027</strong><br>
   I build backend systems and applied AI tools. I’m especially interested in what happens when a request is retried, a process crashes, or the evidence is incomplete.
 </p>
 
