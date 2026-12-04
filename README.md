@@ -1,79 +1,26 @@
-<p align="center">
-  <img src="./midnight-hero.svg" width="100%" alt="Aahana Ahir, final-year B.Tech student exploring software, data and AI" />
-</p>
-
-<h1 align="center">Aahana Ahir</h1>
+<h1 align="center">Hi, I’m Aahana Ahir</h1>
 
 <p align="center">
-  <strong>Final-year B.Tech student · Software, data, AI and product</strong>
+  <strong>Computer Science · VIT Bhopal University · Class of 2027</strong><br>
+  I build backend systems and applied AI tools. I’m especially interested in what happens when a request is retried, a process crashes, or the evidence is incomplete.
 </p>
-
-I like figuring out where a workflow gets messy, then building something that makes it easier.
-
-```yaml
-interests: [software, data, applied AI, product engineering]
-tools: [Python, SQL, TypeScript, React, FastAPI, Flask]
-open_to: [internships, entry-level roles, project collaboration]
-```
-
-## Tools in use
 
 <p align="center">
-  <img src="./midnight-skills.svg" width="100%" alt="Languages: Python, SQL and TypeScript. Frontend: React. Backend: FastAPI, Flask and PostgreSQL. AI and data: NLP and FAISS." />
+  Open to graduate software engineering roles · Available to join before graduation<br>
+  <a href="https://aahanaahir22.github.io/">Portfolio</a> · <a href="https://www.linkedin.com/in/aahanaahir02/">LinkedIn</a>
 </p>
 
-| Area | Where I’ve used it |
-| --- | --- |
-| **Python and NLP** | Data analysis and sentiment-analysis experiments. |
-| **SQL** | Querying and working with structured data. |
-| **TypeScript and React** | The interactive incident-investigation interface in [OpsAssist AI](https://github.com/aahanaahir22/opsassist-ai). |
-| **FastAPI and PostgreSQL** | The API and persistence stack documented in [OpsAssist AI](https://github.com/aahanaahir22/opsassist-ai). |
-| **Flask** | The backend for a mini app. |
-| **FAISS** | The semantic retrieval index documented in [OpsAssist AI](https://github.com/aahanaahir22/opsassist-ai). |
+## Featured projects
 
-## Selected projects
+| Project | What I built | Try it or inspect the evidence |
+| --- | --- | --- |
+| [**Campaign Ledger**](https://github.com/aahanaahir22/campaign-ledger-public) · C++20 | A crash-recoverable campaign analytics service. Recovered results matched DuckDB across 21 query windows after five injected process kills. | [Public replay](https://campaign-ledger-sepia.vercel.app/#replay) · [Crash capture](https://github.com/aahanaahir22/campaign-ledger-public/blob/main/docs/http-demo/http-capture.json) |
+| [**IntegrateX**](https://github.com/aahanaahir22/integratex) · Python, PostgreSQL, Redis | A payment workflow that records approvals and reuses the original run when Stripe redelivers a webhook. A provider sandbox run verified one order, one HubSpot update, and one Slack notification. | [Public simulator](https://aahanaahir22.github.io/integratex/) · [Provider receipt](https://github.com/aahanaahir22/integratex/blob/main/docs/STAGING_VERIFICATION.md#provider-receipt) |
+| [**Frame Audit**](https://github.com/aahanaahir22/frame-audit) · TypeScript, Next.js, PostgreSQL | A creative QA tool that flags hidden ad content, suggests crops, and keeps approvals tied to a specific revision. Its audit engine matched 72/72 labeled synthetic placement verdicts. | [Creative QA demo](https://frame-audit.vercel.app/) · [Evaluation](https://github.com/aahanaahir22/frame-audit/blob/main/docs/final-verification.md) |
+| [**OpsAssist AI**](https://github.com/aahanaahir22/opsassist-ai) · Python, FastAPI, React | An incident investigator that links each diagnosis to the logs behind it. On ten held-out synthetic incidents, it gave five correct answers and abstained on the other five. | [Investigation sandbox](https://opsassist-ai-fawn.vercel.app/sandbox) · [Engineering review](https://opsassist-ai-fawn.vercel.app/engineering) |
 
-### OpsAssist AI
+## Open-source contributions
 
-I built this prototype to explore how teams could use an AI assistant in their day-to-day operations.
-
-**[Open the project ↗](https://opsassist-ai.aahanaahir12.chatgpt.site/)**
-
-<details>
-<summary><strong>B2B marketplace</strong> · Designing for two sides of a marketplace</summary>
-
-I explored how sellers and manufacturers could list their businesses so buyers could discover them. I also reached out to potential sellers to see who would be interested in listing.
-
-</details>
-
-<details>
-<summary><strong>Distress signal detection</strong> · An academic NLP prototype</summary>
-
-I used sentiment analysis to explore how patterns in public social media posts might surface signs of distress. The project got me thinking about the limits of sentiment scores and when a flagged result needs human judgment.
-
-</details>
-
-## Current focus
-
-- **Building** · Prototypes that make operational and data-heavy tasks easier to navigate.
-- **Exploring** · How evidence-backed AI and product design can make complex workflows easier to follow.
-- **Open to** · Internships, entry-level roles and project collaborations in software, data, AI and product.
-
-## GitHub activity
-
-[Contribution history](https://github.com/aahanaahir22#js-contribution-activity-description) · [Public repositories](https://github.com/aahanaahir22?tab=repositories) · [Achievements](https://github.com/aahanaahir22?tab=achievements)
-
-<img src="./midnight-languages.svg" width="100%" alt="Chart of primary languages across Aahana’s public, non-fork repositories" />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./midnight-snake-dark.svg" />
-  <img src="./midnight-snake-light.svg" width="100%" alt="Animated snake tracing Aahana’s GitHub contribution calendar" />
-</picture>
-
-## Connect
-
-[<kbd>GitHub</kbd>](https://github.com/aahanaahir22) · [<kbd>Portfolio</kbd>](https://aahanaahir22.github.io/) · [<kbd>LinkedIn</kbd>](https://www.linkedin.com/in/aahanaahir02/)
-
-I like building tools that make the next step easier to see.
-
-<img src="./midnight-footer.svg" width="100%" alt="" />
+- [Oncebox #64](https://github.com/dmitriy-iliyov/oncebox/pull/64) — Added a regression test to catch the outbox metrics decorator dropping events it should forward.
+- [Open Source Radar #531](https://github.com/TanbirRamim/open-source-radar/pull/531) — Changed digest selection to show the newest eligible issue for each project.
+- [Hugging Face Hub #5482](https://github.com/huggingface/huggingface_hub/pull/5482) — Clarified how to switch between saved Hub tokens in the CLI documentation.
