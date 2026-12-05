@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="448" height="118" viewBox="0 0 448 118">
+<title>FreeZone B2B · Marketplace and sourcing</title>
+<rect width="448" height="118" fill="#21132c"/>
+<rect x="1" y="1" width="446" height="116" rx="15" fill="#301943" stroke="#72e6c7" stroke-width="2"/>
+<rect x="13" y="15" width="75" height="87" rx="10" fill="#21132c" stroke="#6b486e"/>
+<g fill="none" stroke="#72e6c7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26 46 49 34l24 12v26L49 84 26 72zm0 0 23 12 24-12M49 58v26M38 40l23 12v8"/>
+</g>
+<path d="M422 14l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#72e6c7"/>
+<text x="106" y="29" fill="#72e6c7" font-family="monospace" font-size="12" font-weight="700">MARKETPLACE / SOURCING</text>
+<text x="104" y="66" fill="#fff2dc" font-family="DejaVu Sans, sans-serif" font-size="32" font-weight="700">FreeZone B2B</text>
+<text x="106" y="95" fill="#dac3e7" font-family="monospace" font-size="15">Supplier discovery + quotes</text>
+</svg>

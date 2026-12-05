@@ -50,13 +50,19 @@
       <a href="https://github.com/aahanaahir22/opsassist-ai">Source</a> · <a href="https://opsassist-ai-fawn.vercel.app/sandbox">Investigation sandbox</a> · <a href="https://opsassist-ai-fawn.vercel.app/engineering">Engineering review</a>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://freezoneb2b.vercel.app/"><img src="./assets/arcade/freezone.svg" width="448" alt="FreeZone B2B · Marketplace and sourcing · Supplier discovery and quotes"></a><br>
+      A B2B sourcing marketplace prototype where buyers discover suppliers, request quotes, and review offers before placing an order.<br><br>
+      <a href="https://freezoneb2b.vercel.app/">Marketplace demo</a> · <a href="https://aahanaahir22.github.io/projects/freezoneb2b">Case study</a>
+    </td>
+  </tr>
 </table>
 
 ### More projects
 
 | Project | What I built |
 | --- | --- |
-| [FreeZone B2B](https://freezoneb2b.vercel.app/) · [Case study](https://aahanaahir22.github.io/projects/freezoneb2b) | A sourcing marketplace prototype with supplier discovery and quote-first buying. |
 | [Fintech Payment Reliability & Growth Analytics](https://github.com/aahanaahir22/fintech-payment-growth-analytics) | Analyzed 4,000 synthetic payment attempts across six markets and mapped common failure points to product and operations changes. |
 | [Aahana Ahir Portfolio](https://aahanaahir22.github.io/) · [Source](https://github.com/aahanaahir22/aahanaahir22.github.io) | My interactive Next.js portfolio and project case studies. |
 | [SAM999 / Sector 09](https://sam999-arena.vercel.app/) · [Source](https://github.com/aahanaahir22/SAM999) | A Three.js portfolio and browser-based game modes built for Samihan Kulkarni. |
