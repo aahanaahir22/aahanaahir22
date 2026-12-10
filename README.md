@@ -5,47 +5,77 @@
   </picture>
 </p>
 
-I’m a final-year Computer Science student at VIT Bhopal University, graduating in 2027. I build backend systems, integration workflows, and applied AI tools, with a focus on recovery, retries, and verifiable results.
+<p align="center">
+  <a href="#about">About</a> ·
+  <a href="#top-5-projects">Projects</a> ·
+  <a href="#technical-stack">Technical stack</a> ·
+  <a href="#open-source">Open source</a>
+</p>
 
-**Open to graduate software engineering roles · Available to join before graduation**
+## About
+
+I’m a final-year Computer Science and Engineering student at **VIT Bhopal University**, graduating in **2027**. I build backend services that recover after failures, integrations that handle retries, and incident investigation tools that show the evidence behind their results.
+
+**Open to graduate software engineering roles in backend and systems. Available to join before graduation.**
 
 [Portfolio](https://aahanaahir22.github.io/) · [LinkedIn](https://www.linkedin.com/in/aahanaahir02/) · [All repositories](https://github.com/aahanaahir22?tab=repositories)
 
 ## Top 5 projects
 
 ### 1. Campaign Ledger
-C++20 analytics service with a write-ahead log, checkpoints, and event deduplication. After five injected process kills, all 21 query windows matched DuckDB.
+Built a single-node campaign analytics service with HTTP and CLI ingestion, a write-ahead log, checkpoints, and event deduplication.
+
+**Stack** · C++20, Linux, CMake, DuckDB<br>
+**Verified** · After five injected process kills, all 21 query windows matched DuckDB.
 
 [Source](https://github.com/aahanaahir22/campaign-ledger-public) · [Recovery replay](https://campaign-ledger-sepia.vercel.app/#replay) · [HTTP benchmarks](https://github.com/aahanaahir22/campaign-ledger-public/blob/main/docs/HTTP_BENCHMARKS.md)
 
 ### 2. IntegrateX
-Stripe-to-CRM workflow with a PostgreSQL outbox, idempotent order creation, and human approval. A provider sandbox run confirmed one order, one HubSpot update, and one Slack notification after webhook redelivery.
+Built a payment workflow that records a Stripe event durably, creates one order per payment, and waits for approval before updating the CRM.
+
+**Stack** · Python, FastAPI, PostgreSQL, Redis, Celery<br>
+**Verified** · A provider sandbox run confirmed one order, one HubSpot update, and one Slack notification after webhook redelivery.
 
 [Source](https://github.com/aahanaahir22/integratex) · [Interactive simulator](https://aahanaahir22.github.io/integratex/) · [Provider verification](https://github.com/aahanaahir22/integratex/blob/main/docs/STAGING_VERIFICATION.md#provider-receipt)
 
 ### 3. OpsAssist AI
-Incident investigation tool that ranks likely causes, links them to log evidence, and abstains when evidence is weak. In a 10-case held-out synthetic evaluation, it diagnosed five cases correctly and abstained on five.
+Built an incident investigation tool that ranks possible causes, links findings to logs, and abstains when evidence is weak.
+
+**Stack** · Python, FastAPI, React, PostgreSQL<br>
+**Evaluated** · Diagnosed five of ten held-out synthetic incidents correctly and abstained on the other five.
 
 [Source](https://github.com/aahanaahir22/opsassist-ai) · [Investigation sandbox](https://opsassist-ai-fawn.vercel.app/sandbox) · [Raw evaluation results](https://github.com/aahanaahir22/opsassist-ai/blob/main/docs/release/evidence/diagnosis-test.json)
 
 ### 4. Frame Audit
-TypeScript tool that checks ad placement crops, suggests repairs, and ties approval to a specific revision. It matched 72 of 72 labeled synthetic placement verdicts.
+Built a creative QA tool that checks ad placement crops, suggests repairs, and ties approval to a specific revision.
+
+**Stack** · TypeScript, Next.js, PostgreSQL, Playwright<br>
+**Verified** · The audit engine matched all 72 labeled synthetic placement verdicts.
 
 [Source](https://github.com/aahanaahir22/frame-audit) · [Interactive demo](https://frame-audit.vercel.app/) · [Verification report](https://github.com/aahanaahir22/frame-audit/blob/main/docs/final-verification.md)
 
 ### 5. FreeZone B2B
-Full-stack B2B sourcing prototype with supplier discovery and database-backed workflows for quote requests, quotations, and orders.
+Built a B2B sourcing prototype that takes buyers from supplier discovery through quote requests, supplier offers, and orders.
 
-[Marketplace demo](https://freezoneb2b.vercel.app/) · [Case study](https://aahanaahir22.github.io/projects/freezoneb2b)
+**Stack** · TypeScript, Next.js, PostgreSQL, Drizzle ORM, Clerk
 
-## Technical skills
+[Marketplace demo](https://freezoneb2b.vercel.app/) · [Case study](https://aahanaahir22.github.io/projects/freezoneb2b/)
+
+## Technical stack
 
 - **Languages** · Python, C++20, TypeScript, SQL
 - **Backend and data** · FastAPI, PostgreSQL, Redis, Celery, DuckDB
-- **Frontend and delivery** · React, Next.js, Docker, GitHub Actions, Playwright
+- **Frontend** · React, Next.js
+- **Testing and delivery** · pytest, Playwright, Linux, Docker, GitHub Actions
 
 ## Open source
+
+**Merged contributions**
 
 - Added regression coverage for event forwarding in the outbox metrics decorator. [Oncebox #64](https://github.com/dmitriy-iliyov/oncebox/pull/64)
 - Updated issue digests to select the newest eligible issue per project. [Open Source Radar #531](https://github.com/TanbirRamim/open-source-radar/pull/531)
 - Clarified how to switch between saved Hub tokens in the CLI. [Hugging Face Hub #5482](https://github.com/huggingface/huggingface_hub/pull/5482)
+
+**In review**
+
+- Added a regression test and fixed Airflow CLI output so values stay under the correct column headings. [Apache Airflow #77639](https://github.com/apache/airflow/pull/77639)
