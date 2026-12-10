@@ -4,16 +4,16 @@
 <g font-family="monospace" fill="#F5EAF0">
 <text x="35" y="46" font-size="24">Public repository languages</text>
 <text x="35" y="71" font-size="14" fill="#B9B4C5">Primary language per repository · excludes forks and this profile</text>
-<text x="35" y="115" font-size="16">HTML</text>
+<text x="35" y="115" font-size="16">Python</text>
 <rect x="205" y="103" width="470" height="12" rx="6" fill="#C47A91"/>
-<text x="700" y="115" font-size="15">2</text>
-<text x="35" y="144" font-size="16">Python</text>
-<rect x="205" y="132" width="470" height="12" rx="6" fill="#C47A91"/>
+<text x="700" y="115" font-size="15">3</text>
+<text x="35" y="144" font-size="16">HTML</text>
+<rect x="205" y="132" width="313" height="12" rx="6" fill="#C47A91"/>
 <text x="700" y="144" font-size="15">2</text>
 <text x="35" y="173" font-size="16">TypeScript</text>
-<rect x="205" y="161" width="470" height="12" rx="6" fill="#C47A91"/>
+<rect x="205" y="161" width="313" height="12" rx="6" fill="#C47A91"/>
 <text x="700" y="173" font-size="15">2</text>
 <text x="35" y="202" font-size="16">C++</text>
-<rect x="205" y="190" width="235" height="12" rx="6" fill="#C47A91"/>
+<rect x="205" y="190" width="157" height="12" rx="6" fill="#C47A91"/>
 <text x="700" y="202" font-size="15">1</text>
 </g></svg>
