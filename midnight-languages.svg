@@ -13,10 +13,10 @@
 <text x="35" y="173" font-size="16">HTML</text>
 <rect x="205" y="161" width="313" height="12" rx="6" fill="#C47A91"/>
 <text x="700" y="173" font-size="15">2</text>
-<text x="35" y="202" font-size="16">C++</text>
-<rect x="205" y="190" width="157" height="12" rx="6" fill="#C47A91"/>
-<text x="700" y="202" font-size="15">1</text>
-<text x="35" y="231" font-size="16">JavaScript</text>
+<text x="35" y="202" font-size="16">JavaScript</text>
+<rect x="205" y="190" width="313" height="12" rx="6" fill="#C47A91"/>
+<text x="700" y="202" font-size="15">2</text>
+<text x="35" y="231" font-size="16">C++</text>
 <rect x="205" y="219" width="157" height="12" rx="6" fill="#C47A91"/>
 <text x="700" y="231" font-size="15">1</text>
 </g></svg>
