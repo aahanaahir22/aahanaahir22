@@ -19,6 +19,18 @@ I’m a final-year Computer Science and Engineering student at **VIT Bhopal Univ
 
 [Technical stack](#technical-stack) · [Open source](#open-source) · [All repositories](https://github.com/aahanaahir22?tab=repositories)
 
+### Find the right project
+
+| Hiring focus | Project to review | Evidence to inspect |
+|---|---|---|
+| Backend engineering | [IntegrateX](https://github.com/aahanaahir22/integratex) | [Durable workflow and scaling results](https://github.com/aahanaahir22/integratex/blob/main/docs/SCALING.md) |
+| Systems and data engineering | [Campaign Ledger](https://github.com/aahanaahir22/campaign-ledger-public) | [Crash recovery replay](https://campaign-ledger-sepia.vercel.app/#replay) |
+| Applied AI and reliability | [OpsAssist AI](https://github.com/aahanaahir22/opsassist-ai) | [Incident investigation and evaluation](https://opsassist-ai-fawn.vercel.app/engineering) |
+| Full-stack and QA | [Frame Audit](https://github.com/aahanaahir22/frame-audit) | [Revision approval and release verification](https://github.com/aahanaahir22/frame-audit/blob/main/docs/final-verification.md) |
+| Commercial and marketing analytics | [Zero to Pipeline](https://github.com/aahanaahir22/zero-to-pipeline), [Market Entry Command Center](https://github.com/aahanaahir22/market-entry-command-center), [The Deal Room](https://github.com/aahanaahir22/the-deal-room) | Evidence-backed case studies, scenario models and reproducible commercial analysis |
+
+Each project distinguishes observed test results, simulations and remaining production or independent-user validation.
+
 ## Top 5 projects
 
 <h3><a href="https://github.com/aahanaahir22/campaign-ledger-public"><img src="./assets/profile/studio/campaign-ledger.png" width="1120" alt="Campaign Ledger"></a></h3>
